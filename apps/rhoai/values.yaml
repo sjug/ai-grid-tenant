@@ -61,9 +61,9 @@ dependencies:
   # hub and spoke-b. OLM applies them to the CSV's one Deployment and container.
   rhcl:
     olm:
-      # Staged move to RHCL 1.5.1 (2026-12-11): 1.4.3 has no edge into stable-1.5 (1.5.0 skips >=1.4.4), so
-      # every site crosses stable-1.4 to 1.4.5 first.
-      channel: stable-1.4
+      # RHCL 1.5.1 (Authorino 0.28.1). The chart default, stable, ends at 1.4.3, which has no edge into
+      # stable-1.5 (1.5.0 skips >=1.4.4 only); the sites crossed through stable-1.4.
+      channel: stable-1.5
       config:
         resources:
           limits:

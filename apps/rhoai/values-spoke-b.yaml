@@ -1,7 +1,0 @@
-# Temporary per-site RHCL channel for the staged move to 1.5.1 (2026-12-11); removed when values.yaml selects stable-1.5.
-# version pins startingCSV and makes approval Manual: the 1.5.0 and 1.5.1 InstallPlans are approved by hand after capture.
-dependencies:
-  rhcl:
-    olm:
-      channel: stable-1.5
-      version: v1.5.0
