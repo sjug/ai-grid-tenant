@@ -1,5 +1,0 @@
-# Temporary per-site RHCL channel for the staged move to 1.5.1 (2026-12-11); removed when values.yaml selects stable-1.5.
-dependencies:
-  rhcl:
-    olm:
-      channel: stable
